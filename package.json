@@ -1,0 +1,19 @@
+{
+  "name": "keyring",
+  "version": "0.1.0",
+  "description": "Guard your AI agents' CLI calls with Valiron trust ratings + Slack approvals.",
+  "bin": {
+    "keyring": "bin/keyring"
+  },
+  "scripts": {
+    "setup": "bash demo/setup.sh",
+    "stop": "bash demo/stop.sh",
+    "demo:tests": "bash demo/agent-tests.sh",
+    "demo:simple": "bash demo/simple-test.sh",
+    "demo": "bash demo/run-valiron-demo.sh",
+    "serve": "node bin/keyring serve",
+    "start": "node bin/keyring serve",
+    "test": "node test/core.test.js && node test/trust.test.js"
+  },
+  "license": "MIT"
+}

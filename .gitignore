@@ -1,0 +1,19 @@
+node_modules/
+
+# Secrets — never commit. Use .env.example as the template.
+.env
+.env.*
+!.env.example
+
+# Local state + logs
+.keyring*.json
+*.log
+*.pid
+*.tmp
+
+# Session / tooling artifacts
+.remember/
+.playwright-mcp/
+
+# Loose screenshots (may contain captured workspace data)
+*.png
